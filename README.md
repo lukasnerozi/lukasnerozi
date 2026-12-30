@@ -1,65 +1,35 @@
-- 😄 My name is Lukas 👋
-- 👨🏻‍💻 Currently working as a Product Designer and FrontEnd at Clube FII.
-- 🌱 Currently learning -> PHP, Laravel, VueJS...
-- 👯 Completed projects: Canta Galo Chalés.
-- 🤔 Working on my portfolio: [Noisemakers](https://noisemakers-lukas.vercel.app/) / HTML, JS, and CSS.
-- 🚀 LinkedIn: https://www.linkedin.com/in/lukas-nerozi-651443218/
+<h2>Hi, I'm Lukas</h2>
 
-<div align="center" >
-    <h2>Technologies</h2>
-</div>
+<p><b>Full stack developer and product designer (UX/UI)</b> in São Paulo, Brazil. I take products from the first idea in Figma to the code in production.</p>
 
-<div align="center">
-    <img title="PHP" alt="PHP" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/PHP.svg">
-    <img title="Laravel" alt="Laravel" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Laravel.svg">
-    <img title="Javascript" alt="Javascript" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Javascript.svg">
-    <img title="NodeJS" alt="NodeJS" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/NodeJS.svg">
-    <img title="JQuery" alt="JQuery" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/JQuery.svg">
-    <img title="Docker" alt="Docker" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Docker.svg">
-    <img title="MySQL" alt="MySQL" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/MySQL.svg">
-    <img title="VueJS" alt="VueJS" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Vue.svg">
-    <img title="Vite" alt="Vite" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Vite.svg">
-    <img title="Git" alt="Git" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/GIT.svg">
-    <img title="Bash" alt="Bash" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Bash.svg">
-    <img title="CSS" alt="CSS" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/CSS.svg">
-    <img title="HTML" alt="HTML" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/HTML.svg">
-    <img title="Bootstrap" alt="Bootstrap" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Bootstrap.svg">
-    <img title="React" alt="React" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/React.svg">
-    <img title="NextJS" alt="NextJS" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/NextJS.svg">
-</div>
-<div align="center" >
-    <h2>Apps</h2>
-</div>
-<div align="center">
-    <img title="VSCode"alt="VSCode" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/VSCode.svg">
-<img title="Bitbucket"alt="Bitbucket" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Bitbucket.svg">
-<img title="Behance"alt="Behance" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Behance.svg">
-<img title="Discord"alt="Discord" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Discord.svg">
-<img title="GITBash"alt="GITBash" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/GITBash.svg">
-<img title="Github"alt="Github" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Github.svg">
-<img title="Gmail"alt="Gmail" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Gmail.svg">
-<img title="Outlook"alt="Outlook" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Outlook.svg">
-<img title="Photoshop"alt="Photoshop" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Photoshop.svg">
-<img title="Figma"alt="Figma" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Figma.svg">
-<img title="Firebase"alt="Firebase" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Firebase.svg">
-<img title="Excel"alt="Excel" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Excel.svg">
-</div>
-<div align="center" >
-    <h2>OS</h2>
-</div>
-<div align="center">
-    <img title="Linux" alt="Linux" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Linux.svg">
-    <img title="Windows" alt="Windows" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Windows.svg">
-    <img title="Android" alt="Android" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Android.svg">
-</div>
-<div align="center" >
-    <h2>Studing...</h2>
-</div>
-<div align="center">
-    <img title="Lua" alt="Lua" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Lua.svg">
-    <img title="Laravel" alt="Laravel" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Laravel.svg">
-    <img title="VueJS" alt="VueJS" height="60" width="60" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Vue.svg">
-</div>
+<p><a href="https://www.linkedin.com/in/lukasneroziceo"><b>LinkedIn</b></a></p>
 
-<p>Studying always, all the mentioned technologies, there's always something new to learn.</p>
+<h3>Stack</h3>
 
+<p>
+  <img src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/React.svg" alt="React" title="React" height="44" width="44">
+  <img src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/NextJS.svg" alt="Next.js" title="Next.js" height="44" width="44">
+  <img src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Typescript.svg" alt="TypeScript" title="TypeScript" height="44" width="44">
+  <img src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/TailwindCSS.svg" alt="Tailwind" title="Tailwind" height="44" width="44">
+  <img src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Vue.svg" alt="Vue" title="Vue" height="44" width="44">
+  <img src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/NodeJS.svg" alt="Node.js" title="Node.js" height="44" width="44">
+  <img src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/PHP.svg" alt="PHP" title="PHP" height="44" width="44">
+  <img src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Laravel.svg" alt="Laravel" title="Laravel" height="44" width="44">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Rust.svg" alt="Rust" title="Rust" height="44" width="44">
+  <img src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Docker.svg" alt="Docker" title="Docker" height="44" width="44">
+  <img src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Dark/Figma.svg" alt="Figma" title="Figma" height="44" width="44">
+</p>
+
+<h3>Experience</h3>
+
+<p><b>Clube FII</b> · Product Designer and Front-end Developer · 2025 – now<br>
+Design system, white label app for Android and iOS, and client themes that go live without a deploy.</p>
+
+<p><b>Thompson Management Horizons</b> · Full Stack Developer · 2024 – 2025<br>
+Two products, in Brazil and Portugal: payments, subscriptions, APIs and a mobile app.</p>
+
+<h3>Featured project</h3>
+
+<p><a href="https://melven.vercel.app/"><img src="https://raw.githubusercontent.com/lukasnerozi/melven.ai.public/main/assets/readme/banner.webp" alt="The word melven, with six furry pets sitting on its letters" width="100%"></a></p>
+
+<p><b><a href="https://github.com/lukasnerozi/melven.ai.public">Melven</a></b> is a free and open source desktop app to talk to all your AI agents in one window, by text or voice. Built in Rust.</p>
