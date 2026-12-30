@@ -1,6 +1,6 @@
 <h2>Hi, I'm Lukas</h2>
 
-<p><b>Full stack developer and product designer (UX/UI)</b> in São Paulo, Brazil. I take products from the first idea in Figma to the code in production.</p>
+<p><b>Full stack developer and product designer (UX/UI)</b> in São Paulo, Brazil. I take products from the first idea in Figma/Claude Design to the code in production.</p>
 
 <p><a href="https://www.linkedin.com/in/lukasneroziceo"><b>LinkedIn</b></a></p>
 
